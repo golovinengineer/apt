@@ -1,0 +1,66 @@
+Package: dictator
+Architecture: amd64
+Version: 0.4.0
+Priority: optional
+Section: devel
+Maintainer: Sergey Golovin <golovinengineer@icloud.com>
+Installed-Size: 26827
+Depends: libc6 (>= 2.35), libdbus-1-3, libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0
+Recommends: xdg-desktop-portal
+Filename: pool/main/d/dictator/dictator_0.4.0_amd64.deb
+Size: 8352724
+MD5sum: a8a5e25c0da255cfd5ba5ff32d2cc75b
+SHA1: c83af960a79512bf4a039baeaf13937ccf7c9da5
+SHA256: 7be973b6dd680f3cd978c64da8851a8e4bb85bc8d3cb2533728495e77b24922a
+SHA512: b161bf773062a9a589e44beb0c624b444474ee1d9b3e72dea82b406d3bd5b244e269b48c0b69b27bfb391913f6c6792766779c0e387d71b5e109812b5546836b
+Homepage: https://github.com/golovinengineer/canopen-dictator
+Description: CANopen object dictionary editor
+ Dictator edits a CANopen object dictionary in a plain-text project file,
+ imports CANopenEditor XDD, EDS and CanFestival .od files, and generates the C
+ object dictionary for the CANopen stack, EDS and Markdown docs. One binary is
+ the desktop window, the terminal UI and the command line.
+
+Package: dictator
+Architecture: amd64
+Version: 0.5.0
+Priority: optional
+Section: devel
+Maintainer: Sergey Golovin <golovinengineer@icloud.com>
+Installed-Size: 27215
+Depends: libc6 (>= 2.35), libdbus-1-3, libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0
+Recommends: xdg-desktop-portal
+Filename: pool/main/d/dictator/dictator_0.5.0_amd64.deb
+Size: 8463052
+MD5sum: aa5b8c6a16d931a5c48cc4130d79e4c8
+SHA1: 72d127fc45b115841ffd555e20e551833f1f49bc
+SHA256: 21c2a032332a3d8c97220af3a7c6c4628a9f91eac72344f285dcc58255d97fe3
+SHA512: 5163e32ccedc7097b14d11e08b2223532d7baf8cdbc91461ad829c8778940a0439cf8c1bfcc780056d07565eedd52accdc48f7ae7f4e5a265167265d2f413e60
+Homepage: https://github.com/golovinengineer/canopen-dictator
+Description: CANopen object dictionary editor
+ Dictator edits a CANopen object dictionary in a plain-text project file,
+ imports CANopenEditor XDD, EDS and CanFestival .od files, and generates the C
+ object dictionary for the CANopen stack, EDS, XDD and Markdown docs. One binary
+ is the desktop window, the terminal UI and the command line.
+
+Package: dictator
+Architecture: amd64
+Version: 0.6.0
+Priority: optional
+Section: devel
+Maintainer: Sergey Golovin <golovinengineer@icloud.com>
+Installed-Size: 27482
+Depends: libc6 (>= 2.35), libdbus-1-3, libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0
+Recommends: xdg-desktop-portal
+Filename: pool/main/d/dictator/dictator_0.6.0_amd64.deb
+Size: 8596892
+MD5sum: 5eefffa2c1b9064316f3d3e5df36a7cf
+SHA1: 5995c118319797e619b8c34ef1c056c861d6ceaa
+SHA256: b79744042eeccd9255d094db31a6d2276008edcfeb9aa0a64dbe462ccfe27209
+SHA512: ff247aff5736e6da0a59c2f6874ed9d0e4171adf38350fb1b406fe2e92f062890d8cd5c9fe657820dc452f889172bb0d63b2460b288b0a8dc11b9f68a904d3df
+Homepage: https://github.com/golovinengineer/canopen-dictator
+Description: CANopen object dictionary editor
+ Dictator edits a CANopen object dictionary in a plain-text project file,
+ imports CANopenEditor XDD, EDS and CanFestival .od files, and generates the C
+ object dictionary for the CANopen stack, EDS, XDD and Markdown docs. One binary
+ is the desktop window, the terminal UI and the command line.
+
