@@ -1,0 +1,36 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Mon, 07 Dec 2026 16:54:29 +0000
+Origin: Dictator
+Suite: stable
+MD5Sum:
+ 34c845990c227032ca640eb0ad653c62             4153 main/binary-amd64/Packages
+ 87d1a5409acb90a9452e1319c1763932             1396 main/binary-amd64/Packages.gz
+ ca681d0d05ee6238c5d3807274609e61             4153 main/binary-arm64/Packages
+ e2d8049690c815e2867690ba819dde4c             1393 main/binary-arm64/Packages.gz
+SHA1:
+ b019f9397298b1fecb61ce85f155ae94f4c63eb2             4153 main/binary-amd64/Packages
+ 855b2e21e1f8ff34e9d5dccdf91bf1c74e70ad66             1396 main/binary-amd64/Packages.gz
+ faf8d8adf449f19b343830ba6edec656075f4529             4153 main/binary-arm64/Packages
+ 851b100a03f9525b5907fd9cf8526f4af9d35482             1393 main/binary-arm64/Packages.gz
+SHA256:
+ 5b5452d519e0ff4c6ac2100f410a178ed4c8584c6b4c8a2dbf799ada3c9c97ab             4153 main/binary-amd64/Packages
+ a58c5bdc570a9afda9240324727eb0542d85f09b835590c2786117ab94825db3             1396 main/binary-amd64/Packages.gz
+ 7e144dc6250de80105ec79a23af66d98fb0d6d93d32d0f23654aa2d78575f128             4153 main/binary-arm64/Packages
+ c2c24c1e3fed1fcee348096d0cb8189d650b7623073b2355047d14d1699bc688             1393 main/binary-arm64/Packages.gz
+SHA512:
+ 958156e4564847a38707efe6643345d8ed1cd06b578a21be714b22463c811c61dac88953f842df6342370c6cb9092680ac07c858d112f08cc3d9d27dc31bed2d             4153 main/binary-amd64/Packages
+ ba983b647b9752743a78bdac661aff56c698f35ee13cba4ea7808aed68014b03ffdbcdbe5e01458882f2b98753ea15f42e3f79e511e802bed403799393e904be             1396 main/binary-amd64/Packages.gz
+ 49b30c80be812f61c83f89dfd8fe5f5a5cb88dcbb08fca446ba4fd2119ebb592aa2d7fbddb16f65aec208f71bd68732e23f985e68721b811fcb1098719a947d5             4153 main/binary-arm64/Packages
+ 6809bcfd360ace2b69c64c3bd6608131143fa780ae0df151558481aa5e82399cc81dca252fb17fefbdce179a74424bbddd447b265570edc39c0de0e00b5034f0             1393 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQTDG/n3yyNlYcI0J2tZ8TmjRkUbjQUCaxbkxQAKCRBZ8TmjRkUb
+jW4SAPwPv2RrthdzLRW9v0uPVfq34lHYZubWfkziFSoyq2EUDQD/f7mhaRNN9ebu
+4rQWwGnmmi8k7EGRkvLkBgLdQ0TmogU=
+=g9Fd
+-----END PGP SIGNATURE-----

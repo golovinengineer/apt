@@ -1,0 +1,82 @@
+Package: dictator
+Architecture: arm64
+Version: 0.5.0
+Priority: optional
+Section: devel
+Maintainer: Sergey Golovin <golovinengineer@icloud.com>
+Installed-Size: 24394
+Depends: libc6 (>= 2.35), libdbus-1-3, libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0
+Recommends: xdg-desktop-portal
+Filename: pool/main/d/dictator/dictator_0.5.0_arm64.deb
+Size: 7578368
+MD5sum: b5255c12b2d3af9ce8cc183a1c4df2a8
+SHA1: 68100c007291fcf638be2086d008b67930353299
+SHA256: 0e026ad53505def7bdb4aaf696086bfa7554bf1bde73f4e1604accb08df97fb1
+SHA512: e0720aab4d173b69a0874a0b8318f045b93bfb9b1621df387683178e571cddd0a52360393e316b04c9a8784539598aa820dad2025a57d9b401d30f0e9b8174f3
+Homepage: https://github.com/golovinengineer/canopen-dictator
+Description: CANopen object dictionary editor
+ Dictator edits a CANopen object dictionary in a plain-text project file,
+ imports CANopenEditor XDD, EDS and CanFestival .od files, and generates the C
+ object dictionary for the CANopen stack, EDS, XDD and Markdown docs. One binary
+ is the desktop window, the terminal UI and the command line.
+
+Package: dictator
+Architecture: arm64
+Version: 0.6.0
+Priority: optional
+Section: devel
+Maintainer: Sergey Golovin <golovinengineer@icloud.com>
+Installed-Size: 24631
+Depends: libc6 (>= 2.35), libdbus-1-3, libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0
+Recommends: xdg-desktop-portal
+Filename: pool/main/d/dictator/dictator_0.6.0_arm64.deb
+Size: 7655496
+MD5sum: 10b3272b2a800873180ca16e66229e6d
+SHA1: ff1c022c062fe94d1f7e234d809018aa717b2413
+SHA256: 4c0cd43c9231a3e3082dc825a82bb4fc186f194c61a2e14dd5b93c70c18c0c62
+SHA512: a81d3bc652b5080f5f65996da8e7e0ccf21f26232bd48678f2e034674a5b146eca3ca9dd0cbaa6af0da92fc7caefeba16736989197c275b26a4a7b7d01acd4fc
+Homepage: https://github.com/golovinengineer/canopen-dictator
+Description: CANopen object dictionary editor
+ Dictator edits a CANopen object dictionary in a plain-text project file,
+ imports CANopenEditor XDD, EDS and CanFestival .od files, and generates the C
+ object dictionary for the CANopen stack, EDS, XDD and Markdown docs. One binary
+ is the desktop window, the terminal UI and the command line.
+
+Package: dictator
+Architecture: arm64
+Version: 0.7.0
+Priority: optional
+Section: devel
+Maintainer: Sergey Golovin <golovinengineer@icloud.com>
+Installed-Size: 24955
+Depends: libc6 (>= 2.35), libdbus-1-3, libegl1, libfontconfig1 (>= 2.12.6), libgl1, libwayland-client0, libwayland-egl1, libx11-6, libx11-xcb1, libxcb1, libxcursor1, libxi6, libxkbcommon-x11-0, libxkbcommon0
+Recommends: xdg-desktop-portal
+Filename: pool/main/d/dictator/dictator_0.7.0_arm64.deb
+Size: 7714972
+MD5sum: a28f0a485cf751d01c1a70ee57f832bd
+SHA1: e501ac4fcda851354ac1daddea116aea67437cd3
+SHA256: 5b10aef419797e67ab5fbc219281ca14601a8e6aa35dbf510d3750d92ee5f730
+SHA512: 7f9f30aa378f7f3b9ce3fd302f1b5ec31ca94e0d0cc1f1d5c620b59cc77f44b19b49ea633e6d061c3ef7d5265b3fd838d31b9e95dd1dd80da6d1b90454bb14d0
+Homepage: https://github.com/golovinengineer/canopen-dictator
+Description: CANopen object dictionary editor
+ Dictator edits a CANopen object dictionary in a plain-text project file,
+ imports CANopenEditor XDD, EDS and CanFestival .od files, and generates the C
+ object dictionary for the CANopen stack, EDS, XDD and Markdown docs. One binary
+ is the desktop window, the terminal UI and the command line.
+
+Package: scat
+Architecture: arm64
+Version: 0.1.0
+Priority: optional
+Section: comm
+Maintainer: Sergey Golovin <golovinengineer@icloud.com>
+Installed-Size: 1440
+Filename: pool/main/s/scat/scat_0.1.0_arm64.deb
+Size: 511852
+MD5sum: b51af7862be5dab0c01eb6cb5843bc19
+SHA1: 0aa70ecabc40ced2ccb919044a3c6fd02dddbc6a
+SHA256: 721c9128a3a2a5e128be90875d54ef367e042c8d759f662a753d92b7a9e3e4da
+SHA512: 574fbf7a992a342d33d4d1afdf3054d92b8b07f39d3e24c626f604ddb93aca6f7287166858f08cc487f16fd7aedaeaf017de0f829e6b471a03542e311880393d
+Homepage: https://github.com/golovinengineer/scat
+Description: Serial terminal for embedded developers
+
