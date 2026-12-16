@@ -1,0 +1,26 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Wed, 16 Dec 2026 14:13:31 +0000
+Origin: Dictator
+Suite: stable
+MD5Sum:
+ 710048e455474e5e5b46deaf54929bdc             5397 main/binary-amd64/Packages
+ 12fc407269ca216bde67a4484df7c2e7             1773 main/binary-amd64/Packages.gz
+ a6dec0b4991bd5b9b44e0d4faf79384a             5397 main/binary-arm64/Packages
+ c35e72f6c26c8ea5a02cf6d72c4e1016             1770 main/binary-arm64/Packages.gz
+SHA1:
+ a90a24aa4516f605c337f7a617a85c6a1ad5a4f1             5397 main/binary-amd64/Packages
+ ea9f3f39a7ef7a5ab7a81708a9e798fe252a0365             1773 main/binary-amd64/Packages.gz
+ a774850c728b61a506cac369632cf330ab4d37c6             5397 main/binary-arm64/Packages
+ 06ef1a765c1f18e38e841e0d921d617cff032d0a             1770 main/binary-arm64/Packages.gz
+SHA256:
+ 63bc847ab4a44baa273935c0303185ab3dca885b05a534ca6d6d4e6b930cd0ad             5397 main/binary-amd64/Packages
+ c8d57d4ffba33485128ea9c3c2df91002e169033c04c756a82b746f3c606eed3             1773 main/binary-amd64/Packages.gz
+ 3dcee9a18f0d2f8c563d1c2392ab5c2af1804e00a1d91639768a5a9995a06fe2             5397 main/binary-arm64/Packages
+ d7d386b6080c18f419c95fca0eb0b719bab0e4c7a6a0d8b80c7da64ce2b33ebd             1770 main/binary-arm64/Packages.gz
+SHA512:
+ b135a685b22e38b47606d28dfa87a17ebc0c7ab845a7f1362a68aaa5c254069c79e3dc112f732f75485b26cb22e0c8607d4315680520a2ffe55be8ed4b53e09e             5397 main/binary-amd64/Packages
+ 46e0e88ed6c32aa21291f85c5f8fcbcf1765fa0a80279b37ed2e29079e7da29581b79bcb6259cda1c8097780341efb8c8a2f3290d0d147443f71a0d7a958becb             1773 main/binary-amd64/Packages.gz
+ 8f8521c98de7693912d15d1cb602a27c448f8f81e292e8cea1cad6655dd57145b4f7be6c415338441f1c23d829052ce5d5bd7330634b07c3aa79a7e767c02c1f             5397 main/binary-arm64/Packages
+ 291e56bdf54218e6a1384d89875eef77cd5072444e34d22b1412b6edd1c5c1b45c6829f54432432c75ffaf7e129440c72f75b288acc45d64fa0f5e228bfbc439             1770 main/binary-arm64/Packages.gz
